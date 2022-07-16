@@ -1,2 +1,2 @@
-Add legal page
-Add contact page
+* Add legal page
+* Add contact page
